@@ -359,7 +359,17 @@ categories:
     - quran
     - dataset
     - audio
-    license: verify
+    license: verify  - name: islamic-data-json
+    url: https://github.com/AhmedElaaserAI/islamic-data-json
+    description: Unified UTF-8 JSON and jsDelivr CDN dataset covering 6 Arabic Quran Tafsirs (6,236 ayahs each), 56 verified Ayah-by-Ayah audio reciters, 604 Madinah Mushaf pages, and Hisn al-Muslim Adhkar.
+    tags:
+    - quran
+    - dataset
+    - tafsir
+    - audio
+    - arabic
+    license: MIT
+
 - id: models
   name: Models
   resources:

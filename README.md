@@ -64,6 +64,7 @@ Maintained by [Mhammed Talhaouy](https://github.com/tal7aouy).
 - [ahishamm/QURANICWhisperDataset](https://huggingface.co/datasets/ahishamm/QURANICWhisperDataset) - Audio/text dataset for Quran ASR experiments.
 - [sobolev210/quran-recitation-errors](https://huggingface.co/datasets/sobolev210/quran-recitation-errors) - Quran recitation error audio dataset.
 - [RetaSy/quranic_audio_dataset](https://huggingface.co/datasets/RetaSy/quranic_audio_dataset) - Quranic audio dataset for ASR and audio classification.
+- [islamic-data-json](https://github.com/AhmedElaaserAI/islamic-data-json) - Unified UTF-8 JSON and jsDelivr CDN dataset covering 6 Arabic Quran Tafsirs (6,236 ayahs each), 56 verified Ayah-by-Ayah audio reciters, 604 Madinah Mushaf pages, and Hisn al-Muslim Adhkar, with TypeScript types and `llms.txt`.
 
 ## Models
 
