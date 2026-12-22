@@ -133,6 +133,16 @@ categories:
     - quran
     - api
     license: verify
+  - name: Akıl Kuran API
+    url: https://github.com/alitura1/akilkuran-api
+    description: Free API (key required) and MCP server for Turkish Quran translations, word-by-word analysis from the Quranic Arabic Corpus, Arabic roots with four classical dictionaries, and search.
+    tags:
+    - quran
+    - api
+    - translation
+    - search
+    - mcp
+    license: Site terms; translations belong to their authors (attribution required); free API key
 - id: datasets
   name: Datasets
   resources:

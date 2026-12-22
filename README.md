@@ -33,6 +33,7 @@ Maintained by [Mhammed Talhaouy](https://github.com/tal7aouy).
 - [renomureza/quran-api-id](https://github.com/renomureza/quran-api-id) - Indonesian Quran REST API with translations, tafsir, and audio.
 - [bachors/Al-Quran-ID-API](https://github.com/bachors/Al-Quran-ID-API) - Indonesian Quran API with translation and audio.
 - [GlobalQuran](https://github.com/GlobalQuran/site) - GlobalQuran API-driven Quran site code and data access patterns.
+- [Akıl Kuran API](https://github.com/alitura1/akilkuran-api) - Free API (key required) and MCP server for Turkish Quran translations, word-by-word analysis from the Quranic Arabic Corpus, Arabic roots with four classical dictionaries, and search.
 
 ## Datasets
 
